@@ -18,6 +18,7 @@ Output plugins preform actions, such as generating ban configs for nginx or addi
 **Data structure**
 There should be a general structure of how data is stored. As of now it is:
  $data = {plugin (usually input)} => {ipData} => [info about the ip]
+
                      {pluginData} => (varies by plugin)
 
 This way any plugin can get data about any ip, it just needs to know the source (plugin).
