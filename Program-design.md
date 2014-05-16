@@ -2,7 +2,7 @@
 This is just the parent. It will manage running the plugins according to the config (autoban.cfg) and handle most things relating to the global aspects of the program.
 
 **Autoban.cfg**
-ALL configuration should be defined here. The plugins should just be able to run w/o modification. Or that is the hope anyway...
+ALL configuratable items should be defined here. The plugins should just be able to run w/o modification. Or that is the hope anyway...
 
 **Input plugins**
 These gather data from some source (ie elasticsearch) that will then be used by a filter for analysis.
