@@ -1,8 +1,22 @@
+### Main program
 **Autoban.pl**
 This is just the parent. It will manage running the plugins according to the config (autoban.cfg) and handle most things relating to the global aspects of the program.
 
 **Autoban.cfg**
 ALL configuratable items should be defined here. The plugins should just be able to run w/o modification. Or that is the hope anyway...
+
+###Plugins
+
+<pre>
+The current design is as follows (? denotes proposed and not yet created or designed):
+
+Inputs            →           Filters        →       Outputs
+[Nginx logs from ES]          [Whitelist]            [Nginx ban list]
+[Apache logs from ES]         [Allow Rules?]         [PfSense ip blocks?]
+[Varnish logs from ES?]       [Blacklist?]           [Hosts.deny?]
+[SSH logs from ES?]           [Block Rules?]         [Iptables?]   
+                              [geoip]                [Apache deny?]
+</pre>
 
 **Input plugins**
 These gather data from some source (ie elasticsearch) that will then be used by a filter for analysis.
