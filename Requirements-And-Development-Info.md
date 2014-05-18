@@ -1,9 +1,7 @@
 ###Requirements
 Autoban is known to require:
-
-Search::Elasticsearch >= 1.11
-
-Elasticsearch >= 1.0.0 
+* Search::Elasticsearch >= 1.11
+* Elasticsearch >= 1.0.0 
 
 Each plugin has their own requirements. Please see each the top of each plugin for the required modules.
 
