@@ -40,3 +40,7 @@ This way any plugin can get data about any ip, it just needs to know the source 
 **Data flow**
 Data must come from inputs, however where it goes after that should be up to you. I figure each input will have a filter to analyze the data from a specific input, but there will also be more generic inputs that will do things such as whitelisting or blacklisting and prevent/make an output preform an action. 
 Outputs on the other hand should be fairly agnostic and generate bans for any relevant data (ie nginx-ban can create ip bans for nginx-es or apache-es inputs). The output plugins should specify what input data should be used with that plugin. 
+
+
+###Design Requirements
+Autoban and all plugins should support both ipv4 and ipv6. 
