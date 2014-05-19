@@ -2,7 +2,7 @@ Autoban can use a significant amount of memory on the host you run it on. The mo
 
 It can max out a cpu core as well, but this can be overcome by using nice. 
 
-To diagnose the resources used, you can use time on _time -l autoban.pl_ on OS X or _time -v autoban.pl_ on linux.
+To diagnose the resources used, you can use _time -l autoban.pl_ on OS X or _time -v autoban.pl_ on linux.
 
 
 Lastly, depending on your ES cluster and how much data you are analyzing, this might put high load on your ES cluster.
