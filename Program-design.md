@@ -1,8 +1,8 @@
 ### Main program
-**Autoban.pl**
+**autoban.pl**
 This is just the parent. It will manage running the plugins according to the config (autoban.cfg) and handle most things relating to the global aspects of the program.
 
-**Autoban.cfg**
+**autoban.cfg**
 ALL configuratable items should be defined here. The plugins should just be able to run w/o modification. Or that is the hope anyway...
 
 ###Plugins
@@ -43,4 +43,4 @@ Outputs on the other hand should be fairly agnostic and generate bans for any re
 
 
 ###Design Requirements
-Autoban and all plugins should support both ipv4 and ipv6. 
+autoban and all plugins should support both ipv4 and ipv6. 
