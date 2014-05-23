@@ -1,5 +1,5 @@
 ###Requirements
-Autoban is known to require:
+autoban is known to require:
 * Search::Elasticsearch >= 1.11
 * Elasticsearch >= 1.0.0 
 
