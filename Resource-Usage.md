@@ -5,4 +5,4 @@ It can max out a cpu core as well, but this can be overcome by using nice.
 To diagnose the resources usage, you can use _time -l autoban.pl_ on OS X or _time -v autoban.pl_ on linux.
 
 
-Lastly, depending on your ES cluster and how much data you are analyzing, this might put high load on your ES cluster.
+Lastly, depending on your ES cluster and how much data you are analyzing, this can put a high load on your ES cluster (or maybe crash it...).
