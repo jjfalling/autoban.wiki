@@ -1,4 +1,4 @@
-autoban can use a significant amount of memory on the host you run it on. The more traffic you have and the more data you configure autoban to look at, the more it will use (possibly hundreds of MB). 
+autoban can use a significant amount of memory on the host you run it on. The more traffic you have and the more data you configure autoban to look at, the more it will use (possibly hundreds or thousands of MB). 
 
 It can max out a cpu core as well, but this can be overcome by using nice. 
 
