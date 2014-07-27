@@ -1,7 +1,8 @@
 ### Memory and CPU usage
-autoban can use a significant amount of memory on the host you run it on. The more traffic you have and the more data you configure autoban to look at, the more it will use (possibly hundreds or thousands of MB). 
+autoban can use a significant amount of memory on the host you run it on. The more traffic you have and the more data you configure autoban to look at, the more it will use (possibly hundreds of MB to GBs). 
 
 autoban can max out all of your cpus/cores. Some tasks fork, such as searching for data on ip addresses. The number of forks is configurable in autoban.conf and you will need to see what values work best for your use case.
+
 
 To diagnose the resources usage, you can use _time -l autoban.pl_ on OS X or _time -v autoban.pl_ on linux.
 
