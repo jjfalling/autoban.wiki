@@ -1,0 +1,1 @@
+The autoban project. Copyright Jeremy Falling. Licensed under the GNU General Public License v3
