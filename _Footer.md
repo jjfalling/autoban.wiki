@@ -1,1 +1,1 @@
-The autoban project. Copyright [Jeremy Falling](http://falling.se/). Licensed under the GNU General Public License v3
+The autoban project. Licensed under the GNU General Public License v3
