@@ -1,1 +1,1 @@
-The autoban project. Licensed under the GNU General Public License v3
+The autoban project. Published under the GNU General Public License version 3
