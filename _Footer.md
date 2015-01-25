@@ -1,1 +1,1 @@
-The autoban project. Published under the GNU General Public License version 3
+The autoban project © Jeremy Falling. Published under the GNU General Public License version 3
