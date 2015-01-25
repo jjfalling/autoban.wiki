@@ -1,0 +1,2 @@
+###Installing autoban
+Just git clone this repo to install autoban, then run `cpanm < dependencies.txt` to install all of the dependencies. Lastly, autoban should be run as its own user and all files should only be writeable by this user.
